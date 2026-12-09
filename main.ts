@@ -40,6 +40,7 @@ function prepareDestination(destination: string): void {
 }
 
 // The cat, presumably, remains entirely unbothered by the schedule.
+// Royal protocol, regrettably, offers no fast-track for commuters.
 function persistExcuse(settings: ExcuseSettings): void {
   const approvedExcuse = validate(settings.excuseText, settings);
   prepareDestination(settings.destination);
